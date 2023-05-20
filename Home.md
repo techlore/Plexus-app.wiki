@@ -6,8 +6,8 @@
 ## Explanation
 Google Play Services are an integral part of most Android devices that enable users to utilize their Google account on their phone, as well as enable Google-specific features for applications that rely on them.
 
-When users move to a de-googled ROM like [GrapheneOS](https://grapheneos.org/), [CalyxOS](https://calyxos.org/) or [LineageOS](https://lineageos.org/), they are faced with opening their standard applications hoping they work. Plexus aims to beat the guessing game and allow users to know exactly what will happen once they flash a new ROM.
-<br>Plexus supports ROMs with no Google Play Services like GrapheneOS, as well as ROMs with [microG](https://microg.org/) (an open source alternative of Google Play Services) like CalyxOS.</br>
+When users move to a de-googled ROM like [GrapheneOS](https://grapheneos.org/), [CalyxOS](https://calyxos.org/) or [LineageOS](https://lineageos.org/), they are faced with opening their apps hoping they function properly. Plexus aims to beat the guessing game, allowing users to know exactly what apps work when they flash a new ROM.
+<br>Plexus supports ROMs with no Google Play Services like _GrapheneOS_, as well as ROMs with [microG](https://microg.org/) (an open source alternative of Google Play Services) like _CalyxOS_.</br>
 
 
 
