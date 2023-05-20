@@ -12,7 +12,7 @@ When users move to a de-googled ROM like [GrapheneOS](https://grapheneos.org/), 
 
 
 ## What do the icons mean?
-- <img src="https://github.com/techlore/Plexus-app/assets/ic_degoogled.svg" width="30"/> <img src="https://img.shields.io/static/v1?label=&message=de-Googled&color=grey&style=for-the-badge" alt="de-Googled">
+- <img src="https://github.com/techlore/Plexus-app/blob/main/assets/ic_degoogled.svg" width="30"/> <img src="https://img.shields.io/static/v1?label=&message=de-Googled&color=grey&style=for-the-badge" alt="de-Googled">
 - <img src="https://github.com/microg/microg.org/blob/master/img/microg_colored_c.svg" width="30"/> <img src="https://img.shields.io/static/v1?label=&message=microG&color=grey&style=for-the-badge" alt="microG">
 
 
