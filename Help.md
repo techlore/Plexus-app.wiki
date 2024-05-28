@@ -33,7 +33,7 @@
 
 
 ## Apps submission procedure
-1. Select `Submit rating` from the navigation menu.
+1. Select `Submit rating` from the bottom navigation menu.
 2. Tap on an app you want to submit rating for.
 3. Tap on the `Submit` button at the bottom.
 4. Select the current installed ROM on your device from the dropdown.
