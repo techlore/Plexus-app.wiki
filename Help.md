@@ -36,7 +36,8 @@
 1. Select `Submit rating` from the bottom navigation menu.
 2. Tap on an app you want to submit rating for.
 3. Tap on the `Submit` button at the bottom.
-4. Select the current installed ROM on your device from the dropdown.
-5. Verify your email.
-6. Select a `Status (Gold, Bronze etc.)` and optionally enter a note about the respective app.
-7. Tap on :ballot_box_with_check: at the bottom.
+4. If submitting for the first time:
+   - Select the current installed ROM on your device from the dropdown.
+   - Verify your email.
+5. Select a `Status (Gold, Bronze etc.)` and optionally enter a note about the respective app.
+6. Tap on :ballot_box_with_check: at the bottom.
