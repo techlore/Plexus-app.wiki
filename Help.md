@@ -2,6 +2,7 @@
 - [Icons](#icons)
 - [Status](#status)
 - [Other](#other)
+- [Common issues to check in apps](#common-issues-to-check-in-apps)
 - [Apps submission procedure](#apps-submission-procedure)
 
 
@@ -29,6 +30,17 @@
 - <img src="https://img.shields.io/static/v1?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgLTk2MCA5NjAgOTYwIiB3aWR0aD0iMjQiPjxwYXRoIGZpbGw9IiNGQUZBRkEiIGQ9Ik00MjAtMTYwaDEyMHE4IDAgMTQtNnQ2LTE0cTAtOC02LTE0dC0xNC02SDQyMHEtOCAwLTE0IDZ0LTYgMTRxMCA4IDYgMTR0MTQgNlpNMjgwLTQwcS0zMyAwLTU2LjUtMjMuNVQyMDAtMTIwdi03MjBxMC0zMyAyMy41LTU2LjVUMjgwLTkyMGg0MDBxMzMgMCA1Ni41IDIzLjVUNzYwLTg0MHY3MjBxMCAzMy0yMy41IDU2LjVUNjgwLTQwSDI4MFptMC0yMDB2MTIwaDQwMHYtMTIwSDI4MFptMC04MGg0MDB2LTQwMEgyODB2NDAwWm0wLTQ4MGg0MDB2LTQwSDI4MHY0MFptMCA1NjB2MTIwLTEyMFptMC01NjB2LTQwIDQwWiIvPjwvc3ZnPgo=&label=&message=13.0&color=006397&style=for-the-badge" alt="13.0"> <img src="https://img.shields.io/static/v1?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgLTk2MCA5NjAgOTYwIiB3aWR0aD0iMjQiPjxwYXRoIGZpbGw9IiNGQUZBRkEiIGQ9Ik00MjAtMTYwaDEyMHE4IDAgMTQtNnQ2LTE0cTAtOC02LTE0dC0xNC02SDQyMHEtOCAwLTE0IDZ0LTYgMTRxMCA4IDYgMTR0MTQgNlpNMjgwLTQwcS0zMyAwLTU2LjUtMjMuNVQyMDAtMTIwdi03MjBxMC0zMyAyMy41LTU2LjVUMjgwLTkyMGg0MDBxMzMgMCA1Ni41IDIzLjVUNzYwLTg0MHY3MjBxMCAzMy0yMy41IDU2LjVUNjgwLTQwSDI4MFptMC0yMDB2MTIwaDQwMHYtMTIwSDI4MFptMC04MGg0MDB2LTQwMEgyODB2NDAwWm0wLTQ4MGg0MDB2LTQwSDI4MHY0MFptMCA1NjB2MTIwLTEyMFptMC01NjB2LTQwIDQwWiIvPjwvc3ZnPgo=&label=&message=12.1&color=006397&style=for-the-badge" alt="12.1"> <img src="https://img.shields.io/static/v1?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgLTk2MCA5NjAgOTYwIiB3aWR0aD0iMjQiPjxwYXRoIGZpbGw9IiNGQUZBRkEiIGQ9Ik00MjAtMTYwaDEyMHE4IDAgMTQtNnQ2LTE0cTAtOC02LTE0dC0xNC02SDQyMHEtOCAwLTE0IDZ0LTYgMTRxMCA4IDYgMTR0MTQgNlpNMjgwLTQwcS0zMyAwLTU2LjUtMjMuNVQyMDAtMTIwdi03MjBxMC0zMyAyMy41LTU2LjVUMjgwLTkyMGg0MDBxMzMgMCA1Ni41IDIzLjVUNzYwLTg0MHY3MjBxMCAzMy0yMy41IDU2LjVUNjgwLTQwSDI4MFptMC0yMDB2MTIwaDQwMHYtMTIwSDI4MFptMC04MGg0MDB2LTQwMEgyODB2NDAwWm0wLTQ4MGg0MDB2LTQwSDI4MHY0MFptMCA1NjB2MTIwLTEyMFptMC01NjB2LTQwIDQwWiIvPjwvc3ZnPgo=&label=&message=7.1.1&color=006397&style=for-the-badge" alt="7.1.1"> <img src="https://img.shields.io/static/v1?label=&message=Android versions&color=grey&style=for-the-badge" alt="Android versions">
 
 - <img src="https://img.shields.io/static/v1?logo=googleplay&label=&message=Google Play alt&color=006D36&style=for-the-badge" alt="Google Play alt"> <img src="https://img.shields.io/static/v1?logo=fdroid&label=&message=F-Droid&color=006D36&style=for-the-badge" alt="F-Droid"> <img src="https://img.shields.io/static/v1?logo=android&logoColor=FAFAFA&label=&message=apk&color=006D36&style=for-the-badge" alt="apk"> <img src="https://img.shields.io/static/v1?label=&message=Installation source of apps&color=grey&style=for-the-badge" alt="Installation source of apps">
+
+
+
+## Common issues to check in apps
+A list of some common issues that occur in custom ROMs with microG or no Google Services:
+- **Notifications not working**: Push notifications may fail to sync or appear due to missing Google FCM service or incompatible notification frameworks.
+- **Location services problems**: For navigation apps like Google Maps, GPS or location-based services might not work properly or with reduced accuracy without Google Services.
+- **Unable to make payments or in-app purchases**: Without Google Play Store and services, apps like Google Pay or other payment methods may fail to authenticate or process transactions.
+- **Sign in issues**: Google account integration might be broken or incomplete, preventing sign-ins or syncing with Google services like Gmail, Google Calendar etc.
+- **Limited background usage**: Apps may be restricted from running in the background due to lack of Google Services, resulting in delays or data syncing issues.
+- **Increased battery usage**: Without Google Services, certain apps may consume more battery.
 
 
 
