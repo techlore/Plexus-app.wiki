@@ -52,4 +52,4 @@ A list of some common issues that occur in custom ROMs with microG or no Google 
    - Select the current installed ROM on your device from the dropdown.
    - Verify your email.
 5. Select a `Status (Gold, Bronze etc.)` and optionally enter a note about the respective app.
-6. Tap on :ballot_box_with_check: at the bottom.
+6. Tap on `Submit` at the bottom.
